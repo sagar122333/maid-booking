@@ -1,0 +1,14 @@
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: maid-booking-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: maid_booking
+    ports:
+      - "3306:3306"
+    volumes:
+      - maid-booking-data:/var/lib/mysql
+
+volumes:
+  maid-booking-data:
